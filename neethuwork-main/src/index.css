@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark Sophisticated Portfolio Theme */
+
+@layer base {
+  :root {
+    --background: 260 20% 10%;
+    --foreground: 40 20% 95%;
+
+    --card: 260 18% 13%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 260 18% 13%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 270 60% 65%;
+    --primary-foreground: 260 20% 10%;
+
+    --secondary: 260 15% 18%;
+    --secondary-foreground: 40 20% 95%;
+
+    --muted: 260 15% 16%;
+    --muted-foreground: 260 10% 55%;
+
+    --accent: 270 50% 25%;
+    --accent-foreground: 40 20% 95%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 260 15% 18%;
+    --input: 260 15% 18%;
+    --ring: 270 60% 65%;
+
+    --radius: 0.5rem;
+
+    /* Custom accent colors */
+    --quantum-purple: 270 60% 65%;
+    --quantum-blue: 220 70% 55%;
+    --quantum-lavender: 270 40% 20%;
+    --quantum-mint: 170 40% 20%;
+
+    --sidebar-background: 260 20% 10%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 270 60% 65%;
+    --sidebar-primary-foreground: 260 20% 10%;
+    --sidebar-accent: 260 15% 16%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 260 15% 18%;
+    --sidebar-ring: 270 60% 65%;
+  }
+
+  .dark {
+    --background: 260 20% 10%;
+    --foreground: 40 20% 95%;
+
+    --card: 260 18% 13%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 260 18% 13%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 270 60% 65%;
+    --primary-foreground: 260 20% 10%;
+
+    --secondary: 260 15% 18%;
+    --secondary-foreground: 40 20% 95%;
+
+    --muted: 260 15% 16%;
+    --muted-foreground: 260 10% 55%;
+
+    --accent: 270 50% 25%;
+    --accent-foreground: 40 20% 95%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 260 15% 18%;
+    --input: 260 15% 18%;
+    --ring: 270 60% 65%;
+
+    --quantum-purple: 270 60% 65%;
+    --quantum-blue: 220 70% 55%;
+    --quantum-lavender: 270 40% 20%;
+    --quantum-mint: 170 40% 20%;
+
+    --sidebar-background: 260 20% 10%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 270 60% 65%;
+    --sidebar-primary-foreground: 260 20% 10%;
+    --sidebar-accent: 260 15% 16%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 260 15% 18%;
+    --sidebar-ring: 270 60% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    @apply font-medium tracking-tight text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-sans {
+    font-family: 'Inter', sans-serif;
+  }
+}
